@@ -1,0 +1,278 @@
+/* =========================
+   Risk Form
+   ========================= */
+
+.risk-form {
+  display: flex;
+  flex-direction: column;
+
+  gap: 22px;
+
+  width: 100%;
+}
+
+
+/* =========================
+   Form Group
+   ========================= */
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+
+  gap: 7px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 600;
+
+  color: #374151;
+}
+
+
+/* =========================
+   Inputs
+   ========================= */
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  width: 100%;
+
+  box-sizing: border-box;
+
+  padding: 11px 12px;
+
+  border: 1px solid #d1d5db;
+  border-radius: 7px;
+
+  background: #ffffff;
+
+  color: #1f2937;
+
+  font-size: 14px;
+
+  outline: none;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+
+/* Input focus */
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  border-color: #2563eb;
+
+  box-shadow:
+    0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+
+/* Placeholder */
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #9ca3af;
+}
+
+
+/* Textarea */
+
+.form-group textarea {
+  min-height: 130px;
+
+  resize: vertical;
+
+  line-height: 1.5;
+}
+
+
+/* =========================
+   Small Help Text
+   ========================= */
+
+.form-group small {
+  font-size: 12px;
+
+  color: #6b7280;
+}
+
+
+/* =========================
+   Likelihood + Impact
+   ========================= */
+
+.score-fields {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 20px;
+}
+
+
+/* =========================
+   Inherent Score
+   ========================= */
+
+.inherent-score {
+  display: flex;
+  flex-direction: column;
+
+  padding: 20px;
+
+  border: 1px solid #e5e7eb;
+  border-radius: 9px;
+
+  background: #f9fafb;
+}
+
+
+/* Label */
+
+.inherent-score-label {
+  font-size: 13px;
+
+  font-weight: 600;
+
+  color: #6b7280;
+}
+
+
+/* Score */
+
+.inherent-score-value {
+  margin-top: 5px;
+
+  font-size: 32px;
+
+  font-weight: 700;
+
+  color: #1f2937;
+}
+
+
+/* Description */
+
+.score-description {
+  margin-top: 3px;
+
+  font-size: 12px;
+
+  color: #9ca3af;
+}
+
+
+/* =========================
+   Form Actions
+   ========================= */
+
+.form-actions {
+  display: flex;
+
+  justify-content: flex-end;
+
+  gap: 12px;
+
+  padding-top: 20px;
+
+  border-top: 1px solid #e5e7eb;
+}
+
+
+/* =========================
+   Buttons
+   ========================= */
+
+.cancel-button,
+.submit-button {
+  padding: 11px 20px;
+
+  border-radius: 7px;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.15s ease;
+}
+
+
+/* Cancel */
+
+.cancel-button {
+  border: 1px solid #d1d5db;
+
+  background: #ffffff;
+
+  color: #374151;
+}
+
+.cancel-button:hover {
+  background: #f9fafb;
+
+  border-color: #9ca3af;
+}
+
+
+/* Submit */
+
+.submit-button {
+  border: none;
+
+  background: #2563eb;
+
+  color: #ffffff;
+}
+
+.submit-button:hover {
+  background: #1d4ed8;
+
+  transform: translateY(-1px);
+}
+
+.submit-button:active {
+  transform: translateY(0);
+}
+
+
+/* =========================
+   Validation
+   ========================= */
+
+.form-group input:invalid:not(:placeholder-shown),
+.form-group textarea:invalid:not(:placeholder-shown) {
+  border-color: #ef4444;
+}
+
+
+/* =========================
+   Responsive
+   ========================= */
+
+@media (max-width: 700px) {
+
+  .score-fields {
+    grid-template-columns: 1fr;
+  }
+
+  .form-actions {
+    flex-direction: column;
+  }
+
+  .cancel-button,
+  .submit-button {
+    width: 100%;
+  }
+
+}

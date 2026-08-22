@@ -1,0 +1,63 @@
+.create-risk-page {
+  min-height: 100vh;
+  padding: 32px 48px;
+  background: #f5f7fb;
+}
+
+.create-risk-header {
+  max-width: 850px;
+  margin: 0 auto 28px;
+}
+
+.create-risk-header h1 {
+  margin: 0;
+  font-size: 32px;
+  color: #1f2937;
+}
+
+.create-risk-header p {
+  margin-top: 8px;
+  color: #6b7280;
+}
+
+.risk-form-container {
+  max-width: 850px;
+  margin: 0 auto;
+
+  padding: 32px;
+
+  background: #ffffff;
+
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+}
+
+.form-error {
+  max-width: 850px;
+  margin: 0 auto 20px;
+
+  padding: 12px 14px;
+
+  border-radius: 7px;
+
+  background: #fee2e2;
+  border: 1px solid #fecaca;
+
+  color: #991b1b;
+
+  font-size: 14px;
+}
+
+@media (max-width: 700px) {
+
+  .create-risk-page {
+    padding: 24px 16px;
+  }
+
+  .risk-form-container {
+    padding: 22px;
+  }
+
+}

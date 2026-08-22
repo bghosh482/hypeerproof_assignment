@@ -1,0 +1,60 @@
+.mitigation-form {
+  display: grid;
+  gap: 14px;
+  margin: 18px 0 20px;
+  padding: 18px;
+  border: 1px solid #dbeafe;
+  border-radius: 8px;
+  background: #eff6ff;
+}
+
+.mitigation-form-field {
+  display: grid;
+  gap: 6px;
+}
+
+.mitigation-form label {
+  color: #1f2937;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.mitigation-form textarea,
+.mitigation-form input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #1f2937;
+  font: inherit;
+  font-size: 14px;
+}
+
+.mitigation-form textarea {
+  min-height: 92px;
+  resize: vertical;
+}
+
+.mitigation-form textarea:focus,
+.mitigation-form input:focus {
+  border-color: #2563eb;
+  outline: 2px solid rgba(37, 99, 235, 0.15);
+}
+
+.mitigation-form input {
+  max-width: 160px;
+}
+
+.mitigation-form button {
+  justify-self: start;
+  border-color: #2563eb;
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.mitigation-form button:hover:not(:disabled) {
+  background: #1d4ed8;
+  color: #ffffff;
+}

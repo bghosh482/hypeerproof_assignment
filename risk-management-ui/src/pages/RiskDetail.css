@@ -1,0 +1,215 @@
+.risk-detail {
+  min-height: 100vh;
+  padding: 40px 48px;
+  box-sizing: border-box;
+  background: #f5f7fb;
+  color: #374151;
+  text-align: left;
+}
+
+.risk-detail > header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 28px;
+}
+
+.risk-detail h1 {
+  margin: 0;
+  color: #111827;
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+.risk-detail header p {
+  max-width: 720px;
+  margin-top: 10px;
+  color: #6b7280;
+  font-size: 15px;
+}
+
+.risk-detail header > div:last-child {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.risk-detail button {
+  padding: 10px 15px;
+  border: 1px solid #d1d5db;
+  border-radius: 7px;
+  background: #ffffff;
+  color: #374151;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.risk-detail button:hover:not(:disabled) {
+  border-color: #2563eb;
+  color: #1d4ed8;
+}
+
+.risk-detail button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.risk-detail header button:first-child,
+.risk-detail section button {
+  border-color: #2563eb;
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.risk-detail header button:first-child:hover,
+.risk-detail section button:hover:not(:disabled) {
+  background: #1d4ed8;
+  color: #ffffff;
+}
+
+.risk-detail > section {
+  margin-bottom: 24px;
+  padding: 24px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  background: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.risk-detail section h2 {
+  margin: 0 0 18px;
+  color: #111827;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+.risk-detail section p {
+  margin: 9px 0;
+  font-size: 14px;
+}
+
+.risk-detail section p strong {
+  display: inline-block;
+  min-width: 110px;
+  color: #111827;
+}
+
+.risk-detail > section:nth-of-type(2) {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.risk-detail > section:nth-of-type(2) h2 {
+  grid-column: 1 / -1;
+  margin-bottom: 0;
+}
+
+.risk-detail > section:nth-of-type(2) > div {
+  padding: 18px;
+  border: 1px solid #e5e7eb;
+  border-left: 4px solid #f59e0b;
+  border-radius: 8px;
+  background: #fffbeb;
+}
+
+.risk-detail > section:nth-of-type(2) > div:last-child {
+  border-left-color: #dc2626;
+  background: #fef2f2;
+}
+
+.risk-detail > section:nth-of-type(2) h3 {
+  margin: 0 0 10px;
+  color: #111827;
+  font-size: 15px;
+}
+
+.risk-detail > section:nth-of-type(2) p {
+  margin-bottom: 12px;
+  color: #4b5563;
+}
+
+.risk-detail > section:nth-of-type(3) > div:first-child {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.risk-detail > section:nth-of-type(3) > div:first-child h2 {
+  margin-bottom: 0;
+}
+
+.risk-detail > section:nth-of-type(3) > p {
+  color: #6b7280;
+}
+
+.risk-detail > section:nth-of-type(3) > div:last-child {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.risk-detail > section:nth-of-type(3) > div:last-child > div {
+  padding: 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: #f9fafb;
+}
+
+.risk-detail > section:nth-of-type(3) > div:last-child h3 {
+  margin: 0 0 8px;
+  color: #111827;
+  font-size: 15px;
+}
+
+.risk-detail > section:nth-of-type(3) > div:last-child p {
+  color: #6b7280;
+}
+
+.risk-detail > section:nth-of-type(3) > div:last-child + button,
+.risk-detail > button:last-child {
+  margin-top: 4px;
+}
+
+.risk-detail > button:last-child {
+  border: none;
+  background: transparent;
+  color: #2563eb;
+  padding-left: 0;
+}
+
+.risk-detail > button:last-child:hover {
+  background: transparent;
+  color: #1d4ed8;
+}
+
+@media (max-width: 700px) {
+  .risk-detail {
+    padding: 24px 16px;
+  }
+
+  .risk-detail > header {
+    flex-direction: column;
+  }
+
+  .risk-detail header > div:last-child {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .risk-detail header > div:last-child button {
+    flex: 1;
+  }
+
+  .risk-detail > section:nth-of-type(2) {
+    grid-template-columns: 1fr;
+  }
+}
