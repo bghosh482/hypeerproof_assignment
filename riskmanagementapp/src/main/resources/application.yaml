@@ -1,0 +1,17 @@
+
+spring:
+  application:
+    name: riskmanagementapp
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/riskmanagement_db
+    username: riskmanagementapp
+    password: riskmanagementapp
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
